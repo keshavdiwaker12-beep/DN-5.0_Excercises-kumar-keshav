@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KafkaProducer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2785970cd9cbc4d6352f90fddd00d2699182597d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3015ad8a31d3713e59aefa399e6e0ca891fd9c86")]
 [assembly: System.Reflection.AssemblyProductAttribute("KafkaProducer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KafkaProducer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
