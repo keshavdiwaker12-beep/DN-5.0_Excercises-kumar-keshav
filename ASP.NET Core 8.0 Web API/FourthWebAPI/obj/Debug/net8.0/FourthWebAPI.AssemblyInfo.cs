@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FourthWebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3f004a87a15a66455cc40db4cf7ec866e6540f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2785970cd9cbc4d6352f90fddd00d2699182597d")]
 [assembly: System.Reflection.AssemblyProductAttribute("FourthWebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FourthWebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
